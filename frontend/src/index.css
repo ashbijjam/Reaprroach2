@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: "Quinia";
+  src: url("/fonts/quinia.otf") format("opentype");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@layer base {
+  body {
+    @apply bg-[#F3EDE2] text-[#1E1C1A] font-sans overflow-x-hidden;
+  }
+}
+
+.obsidian-panel {
+  @apply bg-white/55 backdrop-blur-2xl border border-white/75 rounded-[28px] text-[#1E1C1A] shadow-[0_14px_40px_rgba(68,54,36,0.08),inset_0_1px_0_rgba(255,255,255,0.85)];
+}
+
+.glass-pill {
+  @apply bg-white/65 backdrop-blur-xl border border-white/80 text-[#1E1C1A] shadow-[0_4px_14px_rgba(68,54,36,0.06),inset_0_1px_0_rgba(255,255,255,0.85)];
+}
+
+.glass-lime {
+  @apply bg-gradient-to-br from-[#CCE86D]/70 via-[#CCE86D]/45 to-white/55 backdrop-blur-2xl border border-white/80 text-[#1E1C1A] shadow-[0_16px_40px_rgba(68,54,36,0.10),inset_0_1px_0_rgba(255,255,255,0.8)];
+}
+
+.glass-gold {
+  @apply bg-gradient-to-br from-[#FAD25A]/70 via-[#FAD25A]/45 to-white/55 backdrop-blur-2xl border border-white/80 text-[#1E1C1A] shadow-[0_16px_40px_rgba(68,54,36,0.10),inset_0_1px_0_rgba(255,255,255,0.8)];
+}
+
+.glass-stone {
+  @apply bg-gradient-to-br from-[#E6DFD2]/85 via-white/65 to-white/45 backdrop-blur-2xl border border-white/85 text-[#1E1C1A] shadow-[0_16px_40px_rgba(68,54,36,0.10),inset_0_1px_0_rgba(255,255,255,0.9)];
+}
+
+.glass-coral {
+  @apply bg-gradient-to-br from-[#F15B4C]/60 via-[#F15B4C]/35 to-white/55 backdrop-blur-2xl border border-white/75 text-[#1E1C1A] shadow-[0_16px_40px_rgba(68,54,36,0.10),inset_0_1px_0_rgba(255,255,255,0.8)];
+}
