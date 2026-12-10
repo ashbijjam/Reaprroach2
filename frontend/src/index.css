@@ -4,7 +4,7 @@
 
 @font-face {
   font-family: "Quinia";
-  src: url("/fonts/quinia.otf") format("opentype");
+  src: url("./assets/fonts/quinia.otf") format("opentype");
   font-weight: normal;
   font-style: normal;
   font-display: swap;
