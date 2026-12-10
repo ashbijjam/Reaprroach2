@@ -20,6 +20,12 @@ async function getAccessToken(): Promise<string | null> {
 }
 
 async function isBackendSessionActive(): Promise<boolean> {
+  const isLocalDev =
+    typeof window !== "undefined" &&
+    (window.location.hostname === "localhost" || window.location.hostname === "127.0.0.1");
+  if (!API_BASE && !isLocalDev) {
+    return false;
+  }
   const token = await getAccessToken();
   return Boolean(token);
 }
